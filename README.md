@@ -6,6 +6,10 @@ Kitchen lets an application ask for missing information, bind a reusable workflo
 
 [SDK reference](packages/sdk/README.md) · [Connector guide](packages/sdk/SOURCE-SINK.md) · [Runnable example](examples/custom.ts) · [Flow demo](apps/demo/README.md)
 
+![Flow showing a successful four-step Kitchen SDK run, generated TypeScript, and the execution log](docs/flow-runtime.png)
+
+*The Kitchen SDK running inside Flow with sample inventory and a fixture planner. With 3 units on hand and a target of 12, the workflow logs a local reorder request for 9 units.*
+
 ## Try the SDK in a minute
 
 Use Node.js 22.13+ and npm. The example runs locally with a deterministic planner and an in-memory inventory. It needs no API keys or browser.
