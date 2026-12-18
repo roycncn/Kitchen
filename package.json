@@ -1,0 +1,32 @@
+{
+  "name": "flow-kitchen-workspace",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build -w @flow-kitchen/sdk && npm run build -w @flow-kitchen/sources && npm run build -w @flow-kitchen/react && npm run build -w @flow-kitchen/demo",
+    "typecheck": "npm run build && tsc --noEmit -p tsconfig.tests.json",
+    "test": "tsx --test packages/sdk/test/*.test.ts packages/sources/test/*.test.ts",
+    "demo": "npm run build -w @flow-kitchen/sdk && npm run build -w @flow-kitchen/sources && npm run build -w @flow-kitchen/react && npm run dev -w @flow-kitchen/demo",
+    "example": "tsx examples/custom.ts",
+    "test:e2e": "playwright test",
+    "check": "npm run typecheck && npm test && npm run example",
+    "monitor:nvda": "node scripts/nvda-monitor/run.mjs",
+    "test:monitor": "node --test scripts/nvda-monitor/*.test.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^22.0.0",
+    "prettier": "^3.10.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "license": "Apache-2.0"
+}

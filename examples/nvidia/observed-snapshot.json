@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-09T09:21:06.906Z",
+  "input": {
+    "cik": "0001045810",
+    "period": "2026-10-25"
+  },
+  "output": {
+    "available": true,
+    "complete": true,
+    "observedAt": "2026-12-09T09:21:06.906Z",
+    "sourceUrl": "https://data.sec.gov/submissions/CIK0001045810.json",
+    "synthetic": false,
+    "records": [
+      {
+        "form": "NT 10-Q",
+        "period": "2026-10-25",
+        "filingDate": "2026-12-04",
+        "acceptedAt": "2026-12-04T21:45:13.000Z",
+        "accession": "0001045810-26-000095",
+        "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+      }
+    ]
+  }
+}

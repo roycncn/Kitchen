@@ -1,0 +1,40 @@
+dialog.model-key {
+  border: 1px solid #d6ded6;
+  color: #20352b;
+  width: min(92vw, 430px);
+  padding: 22px;
+  border-radius: 14px;
+  font: 14px/1.6 system-ui;
+}
+dialog.model-key::backdrop {
+  background: #17251d55;
+}
+dialog.model-key form {
+  display: block;
+  padding: 0;
+  border: none;
+  margin: 0;
+}
+dialog.model-key input {
+  border: 1px solid #bdc9c0;
+  border-radius: 7px;
+  width: 100%;
+  padding: 10px;
+}
+dialog.model-key div {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+  margin-top: 16px;
+}
+dialog.model-key button {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 7px;
+  border: 1px solid #d6ded6;
+  cursor: pointer;
+}
+dialog.model-key .primary {
+  background: #2f6b4f;
+  color: white;
+}

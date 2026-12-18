@@ -1,0 +1,29 @@
+{
+  "name": "@flow-kitchen/demo",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx server/index.ts",
+    "build": "tsc --noEmit && vite build",
+    "start": "NODE_ENV=production tsx server/index.ts"
+  },
+  "dependencies": {
+    "@flow-kitchen/react": "0.2.0",
+    "@flow-kitchen/sdk": "0.2.0",
+    "@flow-kitchen/sources": "0.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "compression": "^1.8.2",
+    "express": "^5.2.0",
+    "quickjs-emscripten": "^0.32.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "vite": "^7.3.0"
+  },
+  "devDependencies": {
+    "@types/compression": "^1.8.1",
+    "@types/express": "^5.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}
